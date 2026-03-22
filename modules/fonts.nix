@@ -10,7 +10,7 @@
       nerd-fonts.fira-mono
       noto-fonts
       noto-fonts-cjk-sans
-      noto-fonts-emoji
+      noto-fonts-color-emoji
     ];
     fontDir.enable = true;
     fontconfig.enable = true;

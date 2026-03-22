@@ -19,7 +19,7 @@ in
         # SSH_AUTH_SOCK = "$XDG_RUNTIME_DIR/ssh-agent.socket";
       };
 
-      initExtra = ''
+      initContent = ''
 autoload -z edit-command-line
 zle -N edit-command-line
 bindkey -M vicmd v edit-command-line

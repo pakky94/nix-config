@@ -4,7 +4,7 @@
     chromium
     keepassxc
     obs-studio
-    stremio
+    # stremio
     unzip
     vlc
     ytdownloader

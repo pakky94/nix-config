@@ -31,8 +31,8 @@ in {
   services.printing.drivers = [pkgs.hplipWithPlugin];
   services.xserver.enable = true;
 
-  services.xserver.displayManager.gdm.enable = true;
-  services.xserver.desktopManager.gnome.enable = true;
+  services.displayManager.gdm.enable = true;
+  services.desktopManager.gnome.enable = true;
 
   # services.desktopManager.plasma6.enable = true;
   # programs.ssh.askPassword = pkgs.lib.mkForce "${pkgs.ksshaskpass.out}/bin/ksshaskpass";
@@ -77,8 +77,8 @@ in {
     type = "fcitx5";
     fcitx5.addons = with pkgs; [
       fcitx5-anthy
-      fcitx5-configtool
-      fcitx5-with-addons
+      qt6Packages.fcitx5-configtool
+      qt6Packages.fcitx5-with-addons
       fcitx5-m17n
     ];
   };
@@ -105,7 +105,7 @@ in {
     usbutils
 
     remmina
-    poppler_utils
+    poppler-utils
     foo2zjs
   ];
 

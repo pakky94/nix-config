@@ -48,7 +48,7 @@ with lib;
           ".direnv"
         ];
 
-        extraConfig = {
+        settings = {
           commit.verbose = "true";
           merge.conflictStyle = "diff3";
           pull.ff = "only";
@@ -62,6 +62,8 @@ with lib;
             "git@github.com:".insteadOf = "gh:";
           };
         };
+
+        lfs.enable = true;
       };
 
       lazygit = {
@@ -76,6 +78,14 @@ with lib;
 set -e
 
 git clone --bare $1 ./.bare
+echo "gitdir: ./.bare" > .git
+git config remote.origin.fetch "+refs/heads/*:refs/remotes/origin/*"
+        '')
+
+      (writeShellScriptBin "git-bare-init" ''
+set -e
+
+git init --bare ./.bare
 echo "gitdir: ./.bare" > .git
 git config remote.origin.fetch "+refs/heads/*:refs/remotes/origin/*"
         '')

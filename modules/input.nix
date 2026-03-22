@@ -12,8 +12,8 @@
     type = "fcitx5";
     fcitx5.addons = with pkgs; [
       fcitx5-anthy
-      fcitx5-configtool
-      fcitx5-with-addons
+      qt6Packages.fcitx5-configtool
+      qt6Packages.fcitx5-with-addons
       fcitx5-m17n
     ];
   };

@@ -11,6 +11,7 @@ in
     atac
     cargo
     cmake
+    dotenvx
     elixir
     entr
     gcc
@@ -20,6 +21,7 @@ in
     jq
     gnumake
     ruby
+    unzip
 
     jetbrains-toolbox
     dotnetPkg
