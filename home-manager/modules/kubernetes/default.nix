@@ -6,6 +6,7 @@ let cfg = config.pakky.programs.kubernetes; in
     k9s
     kubectl
     kubectx
+    kubelogin
     kubernetes-helm
     stern
   ];

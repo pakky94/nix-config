@@ -12,7 +12,8 @@ in
       autosuggestion.enable = true;
       enableCompletion = true;
 
-      dotDir = ".config/zsh";
+      # dotDir = "${config.home.homeDirectory}.config/zsh";
+      dotDir = "${config.xdg.configHome}/zsh";
       sessionVariables = { 
         ZDOTDIR = "/home/${cfg.home-manager.username}/.config/zsh"; 
         ${if config.pakky.programs.git.overrideGitSsh then "GIT_SSH" else null} = "/usr/bin/ssh";
@@ -68,9 +69,9 @@ bindkey -M vicmd v edit-command-line
       enable = true;
     };
 
-    # programs.eza = {
-    #   enable = true;
-    # };
+    programs.eza = {
+      enable = true;
+    };
 
     programs.fzf = {
       enable = true;

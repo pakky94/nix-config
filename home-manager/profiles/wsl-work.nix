@@ -15,6 +15,7 @@
   };
 
   home.packages = with pkgs; [
+    azure-cli
   ];
 
   home.file = {
