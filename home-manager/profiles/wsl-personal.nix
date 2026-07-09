@@ -82,7 +82,7 @@
 
       kubernetes.enable = true;
       nushell = {
-        default = true;
+        default = false;
         enable = true;
       };
       nvim.enable = true;
@@ -90,7 +90,7 @@
       zellij.enable = true;
 
       zsh = {
-        default = false;
+        default = true;
         enable = true;
       };
     };

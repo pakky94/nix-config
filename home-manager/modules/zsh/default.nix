@@ -47,7 +47,7 @@ bindkey -M vicmd v edit-command-line
           src = pkgs.fetchFromGitHub {
             owner = "Aloxaf";
             repo = "fzf-tab";
-            rev = "b6e1b22458a131f835c6fe65bdb88eb45093d2d2";
+            rev = "e394092c17277c84cb3d234917c4ac1073102ba6";
             sha256 = "4A7zpaO1rNPvS0rrmmxg56rJGpZHnw/g+x5FJd0EshI=";
           };
         }
@@ -68,9 +68,9 @@ bindkey -M vicmd v edit-command-line
       enable = true;
     };
 
-    # programs.eza = {
-    #   enable = true;
-    # };
+    programs.eza = {
+      enable = true;
+    };
 
     programs.fzf = {
       enable = true;
